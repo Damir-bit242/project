@@ -1,0 +1,231 @@
+﻿Дата,НПЗ,Регион,Событие,Точность даты,Надёжность (по заводу),Худший ущерб 0–4 (по заводу),Источник
+2022-06-22,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2023-05-05,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2023-05-31,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2023-05-31,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2023-10-29,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-01-25,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-01-29,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-01-31,Невский мазут,Город Санкт-Петербург город федерального значения,атака БПЛА,день,Probable,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-02-03,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-02-09,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-02-09,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-12,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-13,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-13,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-13,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-15,НПЗ «Первый завод»,Калужская область,атака БПЛА,день,Probable,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-16,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-16,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-16,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-17,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-03-23,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-04-02,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-04-27,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-04-27,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-05-01,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-05-09,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-05-10,НПЗ «Первый завод»,Калужская область,атака БПЛА,день,Probable,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-05-17,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-05-19,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-06-05,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-06-21,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-06-21,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-06-21,Краснодарский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-07-22,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-07-29,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-09-01,Московский НПЗ,Город Москва столица Российской Федерации город федерального значения,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-10-31,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2024-12-19,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-01-11,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-01-24,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-01-26,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-01-29,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-01-31,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-02-03,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-02-10,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-02-17,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-02-24,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-02-26,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-03-03,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-03-08,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-03-14,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-06-14,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-07-07,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-02,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-02,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-07,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-10,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-10,Ухтинский НПЗ,Республика Коми,атака БПЛА,день,Probable,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-13,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-14,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-15,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-19,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-21,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-24,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-28,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-28,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-30,Краснодарский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-08-30,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-05,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-07,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-13,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-14,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-18,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-18,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-20,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-20,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-24,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-09-26,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-03,Орскнефтеоргсинтез,Оренбургская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-04,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-05,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-06,Тюменский НПЗ,Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-11,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-15,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-16,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-16,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-19,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-10-23,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-02,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-06,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-11,Орскнефтеоргсинтез,Оренбургская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-11,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-14,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-15,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-20,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-29,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-11-30,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-12-05,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-12-06,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-12-12,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-12-14,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-12-14,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2025-12-17,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-01-01,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-01-21,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-01-26,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-02-11,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-02-12,Ухтинский НПЗ,Республика Коми,атака БПЛА,день,Probable,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-02-17,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-03-14,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-03-15,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,месяц,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-03-21,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-03-26,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-03-28,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-02,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-05,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-16,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-18,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-20,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-26,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-28,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-29,Орскнефтеоргсинтез,Оренбургская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-04-30,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-01,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-05,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-07,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-08,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-13,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-15,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-17,Московский НПЗ,Город Москва столица Российской Федерации город федерального значения,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-18,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-19,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-20,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-21,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-22,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-27,Туапсинский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-29,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-05-31,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-02,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-10,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-11,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-12,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-16,Московский НПЗ,Город Москва столица Российской Федерации город федерального значения,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-18,Московский НПЗ,Город Москва столица Российской Федерации город федерального значения,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-20,Тюменский НПЗ,Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-24,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-25,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-06-28,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-02,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-06,Омский НПЗ,Омская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-06,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-08,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-08,ТАИФ-НК,Республика Татарстан (Татарстан),атака БПЛА,день,Claimed only,0,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-08,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-09,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-10,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-12,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-14,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-14,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-16,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-25,Тюменский НПЗ,Тюменская область (кроме Ханты-Мансийского автономного округа-Югры и Ямало-Ненецкого автономного округа),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-29,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-29,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-07-31,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-01,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-02,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-02,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-04,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-05,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-05,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-06,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-08,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-08,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-10,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-11,Орскнефтеоргсинтез,Оренбургская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-13,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-19,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-20,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-21,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-22,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-25,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-25,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-26,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-27,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-28,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-08-30,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-06,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-07,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-08,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-11,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-13,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-13,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-15,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-17,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-20,Московский НПЗ,Город Москва столица Российской Федерации город федерального значения,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-21,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-22,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-23,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-23,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-25,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-25,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-09-26,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-02,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-08,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-08,Омский НПЗ,Омская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-09,Ухтинский НПЗ,Республика Коми,атака БПЛА,день,Probable,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-15,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-30,Новокуйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-10-31,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-01,Лукойл-Нижегороднефтеоргсинтез,Нижегородская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-03,Ярославнефтеоргсинтез,Ярославская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-05,Рязанский НПЗ,Рязанская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-06,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-07,Саратовский НПЗ,Саратовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-09,Киришинефтеоргсинтез,Ленинградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-11,Омский НПЗ,Омская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-13,Лукойл-Волгограднефтепереработка,Волгоградская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-15,ТАИФ-НК,Республика Татарстан (Татарстан),атака БПЛА,день,Claimed only,0,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-16,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-17,Газпром нефтехим Салават,Республика Башкортостан,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-17,Уфимская группа НПЗ (Башнефть),Республика Башкортостан,атака БПЛА,день,Confirmed,2,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-18,Афипский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,1,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-18,Ильский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,3,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-23,Лукойл-Пермьнефтеоргсинтез,Пермский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-23,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-25,Куйбышевский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-25,Сызранский НПЗ,Самарская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-26,Славянский НПЗ,Краснодарский край,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-11-28,Новошахтинский ЗНП,Ростовская область,атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
+2026-12-03,Танеко,Республика Татарстан (Татарстан),атака БПЛА,день,Confirmed,4,https://docs.google.com/spreadsheets/d/1AHjZvX9Hf-6jdKxcTE8Dw7f6O2_svY0kX54sqKPyU_s
