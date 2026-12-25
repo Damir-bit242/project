@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#F5A524"
+backgroundColor = "#0E141B"
+secondaryBackgroundColor = "#18222E"
+textColor = "#E8EEF4"
+linkColor = "#F5A524"
+borderColor = "#263241"
+showWidgetBorder = true
+baseRadius = "10px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+metricValueFontWeight = 700
+chartCategoricalColors = ["#4C9BE8", "#F5A524", "#36C2A0", "#B48CF2"]
+
+[server]
+enableStaticServing = true
